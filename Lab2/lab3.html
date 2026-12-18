@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Border Login Form</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <!-- External CSS Stylesheet -->
+    <link rel="stylesheet" href="lab3_style.css">
+</head>
+<body>
+
+    <!-- Gradient Border Wrapper -->
+    <div class="gradient-border-wrapper">
+        <div class="login-container">
+            <form class="login-form" action="#" method="POST">
+                <h1 class="form-title">Login</h1>
+
+                <!-- Username Field with Local PNG Icon -->
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <div class="input-field">
+                        <img src="img/user.png" alt="User Icon" class="input-icon">
+                        <input type="text" id="username" name="username" placeholder="Type your username" required>
+                    </div>
+                </div>
+
+                <!-- Password Field with Local PNG Icon -->
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-field">
+                        <img src="img/lock.png" alt="Password Icon" class="input-icon">
+                        <input type="password" id="password" name="password" placeholder="Type your password" required>
+                    </div>
+                </div>
+
+                <!-- Forgot Password Link -->
+                <div class="forgot-password">
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <!-- Gradient Login Button -->
+                <button type="submit" class="login-btn">LOGIN</button>
+
+                <!-- Social Media Sign Up with External Links & Local PNG Icons -->
+                <div class="social-login">
+                    <p>Or Sign Up Using</p>
+                    <div class="social-icons">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Sign up with Facebook">
+                            <img src="img/communication.png" alt="Facebook">
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Sign up with Twitter">
+                            <img src="img/twitter.png" alt="Twitter">
+                        </a>
+                        <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Sign up with Google">
+                            <img src="img/google.png" alt="Google">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bottom Sign Up Link -->
+                <div class="bottom-signup">
+                    <p>Or Sign Up Using</p>
+                    <a href="signup.html" class="signup-link">SIGN UP</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

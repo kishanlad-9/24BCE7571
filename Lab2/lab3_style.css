@@ -1,0 +1,193 @@
+/* Global Reset & Font Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Pure White Page Background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+/* Gradient Border Wrapper */
+.gradient-border-wrapper {
+    width: 100%;
+    max-width: 410px;
+    padding: 6px;
+    border-radius: 14px;
+    background: linear-gradient(45deg, #00dbde, #fc00ff);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* White Card Container inside the Border */
+.login-container {
+    background-color: #ffffff;
+    width: 100%;
+    border-radius: 9px;
+    padding: 45px 40px 35px;
+}
+
+/* Title */
+.form-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 35px;
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    border-bottom: 1.5px solid #d9d9d9;
+    padding-bottom: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.input-field:focus-within {
+    border-bottom-color: #a64bf4;
+}
+
+/* Sizing & Styling for Downloaded Input PNG Icons */
+.input-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 12px;
+    object-fit: contain;
+    opacity: 0.45; /* Softens solid black PNGs to match gray placeholder text */
+}
+
+.input-field input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #333333;
+    background: transparent;
+}
+
+.input-field input::placeholder {
+    color: #adadad;
+}
+
+/* Forgot Password */
+.forgot-password {
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 28px;
+}
+
+.forgot-password a {
+    font-size: 12px;
+    color: #666666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-password a:hover {
+    color: #a64bf4;
+}
+
+/* Gradient Submit Button */
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #00dbde, #fc00ff);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(252, 0, 255, 0.25);
+    transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Social Media Section */
+.social-login {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.social-login p,
+.bottom-signup p {
+    font-size: 12px;
+    color: #666666;
+    margin-bottom: 16px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.social-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+.social-btn:hover {
+    transform: scale(1.08);
+    opacity: 0.9;
+}
+
+/* Sizing for Downloaded Social Media PNG Icons */
+.social-btn img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Bottom Sign Up Section */
+.bottom-signup {
+    text-align: center;
+    margin-top: 75px;
+}
+
+.signup-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333333;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.signup-link:hover {
+    color: #a64bf4;
+}
